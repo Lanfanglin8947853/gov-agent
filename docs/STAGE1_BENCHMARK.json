@@ -1,0 +1,68 @@
+{
+  "tested_at": "2026-12-08 23:52:43",
+  "gpus": [
+    {
+      "gpu": 0,
+      "name": "NVIDIA GeForce RTX 3090",
+      "used_mib": 17266,
+      "total_mib": 24576,
+      "util_pct": 0
+    },
+    {
+      "gpu": 1,
+      "name": "NVIDIA GeForce RTX 3090",
+      "used_mib": 22530,
+      "total_mib": 24576,
+      "util_pct": 0
+    },
+    {
+      "gpu": 2,
+      "name": "NVIDIA GeForce RTX 3090",
+      "used_mib": 22530,
+      "total_mib": 24576,
+      "util_pct": 0
+    }
+  ],
+  "benchmarks": {
+    "qwen3-32b_fast": {
+      "ttft_s": 0.074,
+      "total_s": 1.383,
+      "prompt_tokens": 34,
+      "completion_tokens": 76,
+      "tokens_per_s": 58.1,
+      "sample_answer": "行政处罚设定与实施应遵循以下原则：一是**法定原则**，处罚必须由法律、法规明确设定，不得违法设定或扩大适用；二是**公正、公开原则**，确保程序公正、依据公开，保障当事人权益；三是**比例原则**，处罚应与违法行为的事实、性质及社会危害程度相适应，做到过罚相当。"
+    },
+    "qwen3-32b_thinking": {
+      "ttft_s": 0.094,
+      "total_s": 7.203,
+      "prompt_tokens": 30,
+      "completion_tokens": 407,
+      "tokens_per_s": 57.3,
+      "sample_answer": "行政处罚设定与实施的基本原则：  \n1. **法定原则**：依据法律设定，程序合法，不得越权；  \n2. **公正公开原则**：保障当事人陈述、申辩权，处罚标准透明；  \n3. **过罚相当原则**：处罚程度与违法事实、情节相适应，避免畸轻畸重。  \n\n（共148字）"
+    },
+    "qwen3-vl-4b_text": {
+      "ttft_s": 0.073,
+      "total_s": 1.211,
+      "prompt_tokens": 30,
+      "completion_tokens": 87,
+      "tokens_per_s": 76.5,
+      "sample_answer": "1. 法定原则：行政处罚必须依法律、法规、规章设定，不得越权或随意创设。  \n2. 公正公开原则：处罚应公平合理，程序透明，保障当事人知情权与申辩权。  \n3. 处罚与过错相适应原则：处罚应与违法行为的事实、性质、情节及社会危害程度相匹配，避免过重或过轻。"
+    },
+    "qwen3-vl-4b_vision": {
+      "ttft_s": 4.771,
+      "total_s": 4.925,
+      "prompt_tokens": 85,
+      "completion_tokens": 12,
+      "tokens_per_s": 77.8,
+      "sample_answer": "图片中有一个白色的正方形，背景是蓝色。"
+    },
+    "bge-m3_batch64": {
+      "latency_s": 0.24,
+      "items_per_s": 266.5,
+      "dim": 1024
+    },
+    "bge-reranker_top30": {
+      "latency_s": 0.994
+    }
+  }
+}

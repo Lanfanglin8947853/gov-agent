@@ -1,0 +1,533 @@
+/* 全局色彩与主题系统：遵循 color-scheme + light-dark() + prefers-color-scheme 回退 */
+:root {
+  --bg-page-l: #ffffff;
+  --bg-page-d: #171717;
+  --bg-sidebar-l: #f9f9f9;
+  --bg-sidebar-d: #0f0f0f;
+  --bg-elevated-l: #f3f4f6;
+  --bg-elevated-d: #222222;
+  --bg-composer-l: #f4f4f5;
+  --bg-composer-d: #262626;
+  --bg-hover-l: #eceef1;
+  --bg-hover-d: #2a2a2a;
+  --bg-active-l: #e4e7ec;
+  --bg-active-d: #303030;
+  --bg-user-msg-l: #eff4ff;
+  --bg-user-msg-d: #1e293b;
+
+  --text-main-l: #111827;
+  --text-main-d: #ececec;
+  --text-sub-l: #4b5563;
+  --text-sub-d: #a3a3a3;
+  --text-muted-l: #6b7280;
+  --text-muted-d: #787878;
+
+  --border-l: #e5e7eb;
+  --border-d: #2e2e2e;
+  --border-strong-l: #cbd5e1;
+  --border-strong-d: #404040;
+
+  --brand-l: #1d4ed8;
+  --brand-d: #60a5fa;
+  --brand-fg-l: #ffffff;
+  --brand-fg-d: #0b192c;
+  --brand-soft-l: #dbeafe;
+  --brand-soft-d: #1e3a5f;
+
+  --ok-l: #15803d;
+  --ok-d: #4ade80;
+  --ok-bg-l: #dcfce7;
+  --ok-bg-d: #143321;
+  --warn-l: #b45309;
+  --warn-d: #fbbf24;
+  --warn-bg-l: #fef3c7;
+  --warn-bg-d: #3b2a0a;
+  --err-l: #b91c1c;
+  --err-d: #f87171;
+  --err-bg-l: #fee2e2;
+  --err-bg-d: #3b1313;
+
+  --sb-thumb-l: #8c929c;
+  --sb-thumb-d: #6b7280;
+  --sb-track-l: transparent;
+  --sb-track-d: transparent;
+
+  /* 默认浅色回退 */
+  --bg-page: var(--bg-page-l);
+  --bg-sidebar: var(--bg-sidebar-l);
+  --bg-elevated: var(--bg-elevated-l);
+  --bg-composer: var(--bg-composer-l);
+  --bg-hover: var(--bg-hover-l);
+  --bg-active: var(--bg-active-l);
+  --bg-user-msg: var(--bg-user-msg-l);
+  --text-main: var(--text-main-l);
+  --text-sub: var(--text-sub-l);
+  --text-muted: var(--text-muted-l);
+  --border: var(--border-l);
+  --border-strong: var(--border-strong-l);
+  --brand: var(--brand-l);
+  --brand-fg: var(--brand-fg-l);
+  --brand-soft: var(--brand-soft-l);
+  --ok: var(--ok-l);
+  --ok-bg: var(--ok-bg-l);
+  --warn: var(--warn-l);
+  --warn-bg: var(--warn-bg-l);
+  --err: var(--err-l);
+  --err-bg: var(--err-bg-l);
+  --sb-thumb: var(--sb-thumb-l);
+  --sb-track: var(--sb-track-l);
+
+  @media (prefers-color-scheme: dark) {
+    --bg-page: var(--bg-page-d);
+    --bg-sidebar: var(--bg-sidebar-d);
+    --bg-elevated: var(--bg-elevated-d);
+    --bg-composer: var(--bg-composer-d);
+    --bg-hover: var(--bg-hover-d);
+    --bg-active: var(--bg-active-d);
+    --bg-user-msg: var(--bg-user-msg-d);
+    --text-main: var(--text-main-d);
+    --text-sub: var(--text-sub-d);
+    --text-muted: var(--text-muted-d);
+    --border: var(--border-d);
+    --border-strong: var(--border-strong-d);
+    --brand: var(--brand-d);
+    --brand-fg: var(--brand-fg-d);
+    --brand-soft: var(--brand-soft-d);
+    --ok: var(--ok-d);
+    --ok-bg: var(--ok-bg-d);
+    --warn: var(--warn-d);
+    --warn-bg: var(--warn-bg-d);
+    --err: var(--err-d);
+    --err-bg: var(--err-bg-d);
+    --sb-thumb: var(--sb-thumb-d);
+    --sb-track: var(--sb-track-d);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg-page: light-dark(var(--bg-page-l), var(--bg-page-d));
+    --bg-sidebar: light-dark(var(--bg-sidebar-l), var(--bg-sidebar-d));
+    --bg-elevated: light-dark(var(--bg-elevated-l), var(--bg-elevated-d));
+    --bg-composer: light-dark(var(--bg-composer-l), var(--bg-composer-d));
+    --bg-hover: light-dark(var(--bg-hover-l), var(--bg-hover-d));
+    --bg-active: light-dark(var(--bg-active-l), var(--bg-active-d));
+    --bg-user-msg: light-dark(var(--bg-user-msg-l), var(--bg-user-msg-d));
+    --text-main: light-dark(var(--text-main-l), var(--text-main-d));
+    --text-sub: light-dark(var(--text-sub-l), var(--text-sub-d));
+    --text-muted: light-dark(var(--text-muted-l), var(--text-muted-d));
+    --border: light-dark(var(--border-l), var(--border-d));
+    --border-strong: light-dark(var(--border-strong-l), var(--border-strong-d));
+    --brand: light-dark(var(--brand-l), var(--brand-d));
+    --brand-fg: light-dark(var(--brand-fg-l), var(--brand-fg-d));
+    --brand-soft: light-dark(var(--brand-soft-l), var(--brand-soft-d));
+    --ok: light-dark(var(--ok-l), var(--ok-d));
+    --ok-bg: light-dark(var(--ok-bg-l), var(--ok-bg-d));
+    --warn: light-dark(var(--warn-l), var(--warn-d));
+    --warn-bg: light-dark(var(--warn-bg-l), var(--warn-bg-d));
+    --err: light-dark(var(--err-l), var(--err-d));
+    --err-bg: light-dark(var(--err-bg-l), var(--err-bg-d));
+    --sb-thumb: light-dark(var(--sb-thumb-l), var(--sb-thumb-d));
+    --sb-track: light-dark(var(--sb-track-l), var(--sb-track-d));
+  }
+
+  color-scheme: light dark;
+  accent-color: var(--brand);
+  scrollbar-color: var(--sb-thumb) var(--sb-track);
+  --target-size: 24px;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  height: 100dvh;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  background: var(--bg-page);
+  color: var(--text-main);
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+}
+
+:where(
+  button,
+  select,
+  textarea,
+  input:not([type="checkbox"], [type="radio"]),
+  [role="button"],
+  nav a,
+  label:has(input[type="checkbox"], input[type="radio"])
+) {
+  min-block-size: var(--target-size);
+  min-inline-size: var(--target-size);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+img,
+video {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
+}
+
+/* 滚动条回退（禁止对 scrollbar-color 做 transition） */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--sb-thumb);
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--sb-track);
+  }
+}
+
+/* 规范化无障碍隐藏标签 */
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* 单行省略：保留完整 DOM 文本 */
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 表单与焦点可访问性 */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  font-size: max(0.9375rem, 1em);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+input:user-invalid,
+textarea:user-invalid {
+  border-color: var(--err) !important;
+}
+
+/* 原生模态框 <dialog> 规范 */
+dialog {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg-page);
+  color: var(--text-main);
+  padding: 0;
+  max-width: min(880px, 94vw);
+  width: 100%;
+  max-height: min(86vh, 86dvh);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+}
+
+@media (max-width: 640px) {
+  dialog {
+    max-width: 100vw;
+    max-height: 92dvh;
+    margin: auto 0 0;
+    border-radius: 18px 18px 0 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+/* 自动增高聊天输入框 + CSS Grid 回退 */
+.composer-textarea {
+  field-sizing: content;
+  height: auto;
+  width: 100%;
+  min-block-size: 1.7lh;
+  max-block-size: 9lh;
+  border: 0;
+  background: transparent;
+  resize: none;
+  padding: 6px 4px;
+  line-height: 1.55;
+}
+
+.composer-textarea:focus-visible {
+  outline: none;
+}
+
+@supports not (field-sizing: content) {
+  .growable-textarea {
+    display: grid;
+  }
+  .growable-textarea::after,
+  .growable-textarea > .composer-textarea {
+    grid-area: 1 / 1 / 2 / 2;
+    font: inherit;
+    padding: 6px 4px;
+    line-height: 1.55;
+    max-height: 13.5rem;
+  }
+  .growable-textarea::after {
+    content: attr(data-replicated-value) " ";
+    white-space: pre-wrap;
+    visibility: hidden;
+    overflow: hidden;
+  }
+  .growable-textarea > .composer-textarea {
+    overflow-y: auto;
+  }
+}
+
+/* Markdown 正文排版与引用角标 */
+.md-body {
+  word-break: break-word;
+  line-height: 1.72;
+}
+.md-body > :first-child {
+  margin-top: 0;
+}
+.md-body > :last-child {
+  margin-bottom: 0;
+}
+.md-body p {
+  margin: 0.55em 0;
+}
+.md-body ul,
+.md-body ol {
+  margin: 0.5em 0;
+  padding-inline-start: 1.4em;
+}
+.md-body li {
+  margin: 0.25em 0;
+}
+.md-body h1,
+.md-body h2,
+.md-body h3,
+.md-body h4 {
+  margin: 0.9em 0 0.4em;
+  line-height: 1.35;
+}
+.md-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--bg-elevated);
+  padding: 0.15em 0.4em;
+  border-radius: 5px;
+}
+.md-body pre {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+}
+.md-body pre code {
+  background: transparent;
+  padding: 0;
+}
+.md-body blockquote {
+  margin: 0.65em 0;
+  padding: 0.35em 0.9em;
+  border-inline-start: 3px solid var(--brand);
+  background: var(--bg-elevated);
+  border-radius: 0 8px 8px 0;
+  color: var(--text-sub);
+}
+.md-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.7em 0;
+  font-size: 0.92em;
+}
+.md-body th,
+.md-body td {
+  border: 1px solid var(--border);
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+.md-body th {
+  background: var(--bg-elevated);
+}
+
+.cite-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4em;
+  height: 1.4em;
+  padding: 0 0.38em;
+  margin: 0 0.14em;
+  border-radius: 999px;
+  border: 1px solid var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 0.76em;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  vertical-align: super;
+}
+.cite-badge:hover {
+  background: var(--brand);
+  color: var(--brand-fg);
+}
+
+/* 通用按钮与徽标 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-page);
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.btn:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--brand);
+  color: var(--brand-fg);
+  border-color: var(--brand);
+}
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.07);
+  background: var(--brand);
+}
+.btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+.btn-ghost:hover:not(:disabled) {
+  background: var(--bg-hover);
+}
+.btn-danger {
+  color: var(--err);
+  border-color: var(--err);
+  background: var(--err-bg);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: var(--bg-elevated);
+  color: var(--text-sub);
+  border: 1px solid var(--border);
+}
+.pill-ok {
+  background: var(--ok-bg);
+  color: var(--ok);
+  border-color: transparent;
+}
+.pill-warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+  border-color: transparent;
+}
+.pill-err {
+  background: var(--err-bg);
+  color: var(--err);
+  border-color: transparent;
+}
+
+.dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.dialog-head h1 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.dialog-body {
+  padding: 1.15rem 1.25rem;
+  overflow-y: auto;
+  flex: 1;
+}

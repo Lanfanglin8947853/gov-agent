@@ -1,0 +1,12 @@
+.deploy.json
+.env
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+backend/static/
+data/
+runtime/
+logs/
+*.log
+.venv/

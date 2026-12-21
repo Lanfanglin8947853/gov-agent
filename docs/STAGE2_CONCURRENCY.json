@@ -1,0 +1,97 @@
+{
+  "tested_at": "2026-12-10 12:52:58",
+  "models": {
+    "qwen3-32b": [
+      {
+        "concurrency": 1,
+        "requests": 8,
+        "avg_ttft_s": 0.13,
+        "p95_ttft_s": 0.15,
+        "avg_latency_s": 0.78,
+        "p95_latency_s": 0.986,
+        "total_tokens": 310,
+        "wall_time_s": 6.242,
+        "system_tokens_per_s": 49.7
+      },
+      {
+        "concurrency": 2,
+        "requests": 8,
+        "avg_ttft_s": 0.092,
+        "p95_ttft_s": 0.137,
+        "avg_latency_s": 0.774,
+        "p95_latency_s": 0.974,
+        "total_tokens": 310,
+        "wall_time_s": 3.372,
+        "system_tokens_per_s": 91.9
+      },
+      {
+        "concurrency": 4,
+        "requests": 8,
+        "avg_ttft_s": 0.155,
+        "p95_ttft_s": 0.232,
+        "avg_latency_s": 0.888,
+        "p95_latency_s": 1.157,
+        "total_tokens": 310,
+        "wall_time_s": 1.985,
+        "system_tokens_per_s": 156.2
+      },
+      {
+        "concurrency": 8,
+        "requests": 8,
+        "avg_ttft_s": 0.33,
+        "p95_ttft_s": 0.342,
+        "avg_latency_s": 1.097,
+        "p95_latency_s": 1.294,
+        "total_tokens": 310,
+        "wall_time_s": 1.296,
+        "system_tokens_per_s": 239.2
+      }
+    ],
+    "qwen3-vl-4b": [
+      {
+        "concurrency": 1,
+        "requests": 8,
+        "avg_ttft_s": 0.086,
+        "p95_ttft_s": 0.093,
+        "avg_latency_s": 0.755,
+        "p95_latency_s": 0.909,
+        "total_tokens": 417,
+        "wall_time_s": 6.039,
+        "system_tokens_per_s": 69.0
+      },
+      {
+        "concurrency": 2,
+        "requests": 8,
+        "avg_ttft_s": 0.09,
+        "p95_ttft_s": 0.119,
+        "avg_latency_s": 0.813,
+        "p95_latency_s": 0.941,
+        "total_tokens": 439,
+        "wall_time_s": 3.337,
+        "system_tokens_per_s": 131.5
+      },
+      {
+        "concurrency": 4,
+        "requests": 8,
+        "avg_ttft_s": 0.136,
+        "p95_ttft_s": 0.192,
+        "avg_latency_s": 0.861,
+        "p95_latency_s": 1.014,
+        "total_tokens": 432,
+        "wall_time_s": 1.781,
+        "system_tokens_per_s": 242.5
+      },
+      {
+        "concurrency": 8,
+        "requests": 8,
+        "avg_ttft_s": 0.282,
+        "p95_ttft_s": 0.29,
+        "avg_latency_s": 0.983,
+        "p95_latency_s": 1.12,
+        "total_tokens": 415,
+        "wall_time_s": 1.121,
+        "system_tokens_per_s": 370.2
+      }
+    ]
+  }
+}

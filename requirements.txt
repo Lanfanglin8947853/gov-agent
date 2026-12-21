@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+httpx
+openai
+pyjwt
+jieba
+rank-bm25
+faiss-cpu
+numpy
+pyyaml
+python-multipart
+python-docx
+openpyxl

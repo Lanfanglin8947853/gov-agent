@@ -1,0 +1,57 @@
+# 阶段四（M4）多模型计费与资源成本折算配置
+# 同时支持两种计费口径：
+# 1. token_cost（商业 API 等效按量计费，单位：元 / 百万 tokens）：便于评估未来迁移商业 API 或对外按量收费时的账单
+# 2. gpu_cost（实验室自建服务器按 GPU 实际占用时长折算，单位：元 / 秒）：按 RTX 3090 算力时租 1.80 元/卡·小时（0.0005 元/卡·秒）标定
+
+hardware_baseline:
+  gpu_model: "NVIDIA GeForce RTX 3090 (24GB)"
+  gpu_count: 3
+  price_per_gpu_hour_cny: 1.80
+  price_per_gpu_sec_cny: 0.0005
+
+models:
+  qwen3-32b:
+    tier: large
+    gpus: 2
+    gpu_share: 1.0
+    gpu_cost_per_s: 0.00100
+    price_in: 2.0
+    price_out: 8.0
+    desc: "主力推理模型（GPU1+2 张量并行 TP=2），负责复杂数据分析、多步法规联动与研判专报生成"
+
+  qwen3-vl-4b:
+    tier: small
+    gpus: 1
+    gpu_share: 0.68
+    gpu_cost_per_s: 0.00034
+    price_in: 0.3
+    price_out: 1.2
+    desc: "轻量视觉+文本双栖模型（GPU0 共享），负责单跳法规问答、单图 OCR 核验与意图难度分类"
+
+  qwen3.5-27b:
+    tier: fallback
+    gpus: 1
+    gpu_share: 1.0
+    gpu_cost_per_s: 0.00050
+    price_in: 1.8
+    price_out: 7.0
+    desc: "Ollama 4-bit 单卡降级备用模型，当 GPU1/2 被占用时自动顶替主力模型"
+
+  qwen-plus-cloud:
+    tier: cloud
+    gpus: 0
+    gpu_share: 0.0
+    gpu_cost_per_s: 0.0
+    price_in: 0.8
+    price_out: 2.0
+    desc: "云端商业 API 预留计费基线（纯按 Token 计费，无本地 GPU 时租）"
+
+auxiliary:
+  bge-m3:
+    gpu_share: 0.10
+    cost_per_call: 0.00002
+    desc: "1024 维稠密向量编码服务（GPU0）"
+  bge-reranker-v2-m3:
+    gpu_share: 0.08
+    cost_per_call: 0.00005
+    desc: "Cross-Encoder 重排序服务（GPU0）"

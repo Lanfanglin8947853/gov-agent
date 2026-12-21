@@ -1,0 +1,59 @@
+# 模型注册表：所有模型均通过 OpenAI 兼容接口接入
+# price_in / price_out：模拟计费单价，单位 元/百万 tokens（本地模型按 GPU 时间折算的估计值）
+models:
+  - id: qwen3-32b
+    name: Qwen3-32B-AWQ
+    base_url: http://127.0.0.1:8010/v1
+    model: qwen3-32b
+    role: 主力模型 · 复杂推理
+    vision: false
+    tools: true
+    thinking: true
+    price_in: 2.0
+    price_out: 8.0
+
+  - id: qwen3-vl-4b
+    name: Qwen3-VL-4B
+    base_url: http://127.0.0.1:8011/v1
+    model: qwen3-vl-4b
+    role: 视觉 + 轻量问答
+    vision: true
+    tools: true
+    thinking: false
+    price_in: 0.3
+    price_out: 1.2
+
+  - id: qwen3.5-27b
+    name: Qwen3.5-27B (Ollama)
+    base_url: http://127.0.0.1:11500/v1
+    model: qwen3.5:27b
+    role: 降级备用 · 文本+视觉
+    vision: true
+    tools: true
+    thinking: true
+    price_in: 1.8
+    price_out: 7.0
+
+  # 云端模型预留（需要在 .env 中配置 DASHSCOPE_API_KEY 后启用）
+  - id: qwen-plus-cloud
+    name: 通义千问 Plus（云端）
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    model: qwen-plus
+    api_key_env: DASHSCOPE_API_KEY
+    role: 云端对比基线
+    vision: false
+    tools: true
+    thinking: false
+    price_in: 0.8
+    price_out: 2.0
+
+embedding:
+  base_url: http://127.0.0.1:8012/v1
+  model: bge-m3
+reranker:
+  base_url: http://127.0.0.1:8013
+  model: bge-reranker
+
+# 默认模型和视觉回退模型
+default_model: qwen3-32b
+vision_fallback: qwen3-vl-4b

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">政务智能助手</string>
+    <string name="title_activity_main">政务智能助手</string>
+    <string name="package_name">com.govagent.app</string>
+    <string name="custom_url_scheme">com.govagent.app</string>
+</resources>

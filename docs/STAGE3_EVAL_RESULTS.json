@@ -1,0 +1,1462 @@
+{
+  "generated_at": "2026-12-11 10:41:16",
+  "main_32b_all_20": {
+    "tasks": 20,
+    "passed": 15,
+    "task_completion_rate": 0.75,
+    "avg_fact_hit_rate": 0.9258,
+    "total_tool_calls": 44,
+    "ok_tool_calls": 44,
+    "tool_call_success_rate": 1.0,
+    "avg_tool_steps": 2.2,
+    "fabricated_citations": 0,
+    "avg_time_s": 14.02,
+    "avg_cost_rmb": 0.02648,
+    "total_cost_rmb": 0.52961,
+    "by_category": {
+      "A_法规与精确计算": {
+        "n": 5,
+        "passed": 5,
+        "tool_calls": 11,
+        "ok_calls": 11,
+        "avg_hit": 1.0,
+        "avg_time": 5.21,
+        "pass_rate": 1.0,
+        "tool_success_rate": 1.0,
+        "avg_steps": 2.2
+      },
+      "B_政务数据分析与专报": {
+        "n": 6,
+        "passed": 4,
+        "tool_calls": 17,
+        "ok_calls": 17,
+        "avg_hit": 0.8611,
+        "avg_time": 15.92,
+        "pass_rate": 0.6667,
+        "tool_success_rate": 1.0,
+        "avg_steps": 2.83
+      },
+      "C_多模态材料识别审核": {
+        "n": 5,
+        "passed": 5,
+        "tool_calls": 6,
+        "ok_calls": 6,
+        "avg_hit": 1.0,
+        "avg_time": 16.14,
+        "pass_rate": 1.0,
+        "tool_success_rate": 1.0,
+        "avg_steps": 1.2
+      },
+      "D_跨工具复合法规联动": {
+        "n": 4,
+        "passed": 1,
+        "tool_calls": 10,
+        "ok_calls": 10,
+        "avg_hit": 0.8375,
+        "avg_time": 19.55,
+        "pass_rate": 0.25,
+        "tool_success_rate": 1.0,
+        "avg_steps": 2.5
+      }
+    }
+  },
+  "compare_8_subset": {
+    "qwen3-32b": {
+      "tasks": 8,
+      "passed": 7,
+      "task_completion_rate": 0.875,
+      "avg_fact_hit_rate": 0.975,
+      "total_tool_calls": 17,
+      "ok_tool_calls": 17,
+      "tool_call_success_rate": 1.0,
+      "avg_tool_steps": 2.12,
+      "fabricated_citations": 0,
+      "avg_time_s": 17.81,
+      "avg_cost_rmb": 0.02965,
+      "total_cost_rmb": 0.23721,
+      "by_category": {
+        "A_法规与精确计算": {
+          "n": 2,
+          "passed": 2,
+          "tool_calls": 3,
+          "ok_calls": 3,
+          "avg_hit": 1.0,
+          "avg_time": 5.94,
+          "pass_rate": 1.0,
+          "tool_success_rate": 1.0,
+          "avg_steps": 1.5
+        },
+        "B_政务数据分析与专报": {
+          "n": 2,
+          "passed": 2,
+          "tool_calls": 5,
+          "ok_calls": 5,
+          "avg_hit": 1.0,
+          "avg_time": 26.67,
+          "pass_rate": 1.0,
+          "tool_success_rate": 1.0,
+          "avg_steps": 2.5
+        },
+        "C_多模态材料识别审核": {
+          "n": 2,
+          "passed": 2,
+          "tool_calls": 3,
+          "ok_calls": 3,
+          "avg_hit": 1.0,
+          "avg_time": 18.68,
+          "pass_rate": 1.0,
+          "tool_success_rate": 1.0,
+          "avg_steps": 1.5
+        },
+        "D_跨工具复合法规联动": {
+          "n": 2,
+          "passed": 1,
+          "tool_calls": 6,
+          "ok_calls": 6,
+          "avg_hit": 0.9,
+          "avg_time": 19.94,
+          "pass_rate": 0.5,
+          "tool_success_rate": 1.0,
+          "avg_steps": 3.0
+        }
+      }
+    },
+    "qwen3-vl-4b": {
+      "tasks": 8,
+      "passed": 6,
+      "task_completion_rate": 0.75,
+      "avg_fact_hit_rate": 0.8875,
+      "total_tool_calls": 20,
+      "ok_tool_calls": 18,
+      "tool_call_success_rate": 0.9,
+      "avg_tool_steps": 2.5,
+      "fabricated_citations": 0,
+      "avg_time_s": 16.07,
+      "avg_cost_rmb": 0.00425,
+      "total_cost_rmb": 0.03397,
+      "by_category": {
+        "A_法规与精确计算": {
+          "n": 2,
+          "passed": 2,
+          "tool_calls": 4,
+          "ok_calls": 4,
+          "avg_hit": 1.0,
+          "avg_time": 3.86,
+          "pass_rate": 1.0,
+          "tool_success_rate": 1.0,
+          "avg_steps": 2.0
+        },
+        "B_政务数据分析与专报": {
+          "n": 2,
+          "passed": 1,
+          "tool_calls": 5,
+          "ok_calls": 5,
+          "avg_hit": 0.75,
+          "avg_time": 16.01,
+          "pass_rate": 0.5,
+          "tool_success_rate": 1.0,
+          "avg_steps": 2.5
+        },
+        "C_多模态材料识别审核": {
+          "n": 2,
+          "passed": 2,
+          "tool_calls": 3,
+          "ok_calls": 3,
+          "avg_hit": 1.0,
+          "avg_time": 19.81,
+          "pass_rate": 1.0,
+          "tool_success_rate": 1.0,
+          "avg_steps": 1.5
+        },
+        "D_跨工具复合法规联动": {
+          "n": 2,
+          "passed": 1,
+          "tool_calls": 8,
+          "ok_calls": 6,
+          "avg_hit": 0.8,
+          "avg_time": 24.6,
+          "pass_rate": 0.5,
+          "tool_success_rate": 0.75,
+          "avg_steps": 4.0
+        }
+      }
+    }
+  },
+  "details_32b": [
+    {
+      "task_id": "A1",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "verify_citation",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 1,
+      "verified_cites": 1,
+      "ttft": 3.122,
+      "total_time": 10.094,
+      "prompt_tokens": 10908,
+      "completion_tokens": 198,
+      "cost": 0.0234,
+      "answer_preview": "根据《中华人民共和国食品安全法》第一百二十四条第一款的规定，对于违法生产经营的食品货值金额不足一万元的，并处五万元以上十万元以下罚款；货值金额一万元以上的，并处货值金额十倍以上二十倍以下罚款。本案中，货值金额为3.6万元，因此：\n\n- 法定最低罚款金额为 **36万元**（3.6万元 × 10倍）；\n- 法定最高罚款金额为 **72万元**（3.6万元 × 20倍）。\n\n请结合案件具体情节依法作出处罚决定。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "verify_citation",
+          "ok": true,
+          "time": 3.329,
+          "summary": "核验通过：《中华人民共和国食品安全法》第一百二十四条 真实存在（引用 [1]）"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "3.6 * 10, 3.6 * 20 = [36.0, 72.0]"
+        }
+      ]
+    },
+    {
+      "task_id": "A2",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "search_laws",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 1,
+      "verified_cites": 1,
+      "ttft": 0.719,
+      "total_time": 3.626,
+      "prompt_tokens": 10253,
+      "completion_tokens": 172,
+      "cost": 0.021882,
+      "answer_preview": "根据《中华人民共和国劳动合同法》第八十五条的规定，用人单位逾期不支付劳动报酬的，应当按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金。\n\n因此，对于拖欠的4.8万元劳动报酬：\n- **最低赔偿金**为4.8万元的50%，即2.4万元；\n- **最高赔偿金**为4.8万元的100%，即4.8万元。\n\n最终应付赔偿金的范围为 **2.4万元至4.8万元**。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.0,
+          "summary": "命中 1 条法规依据（模式：exact）"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "4.8 * 0.5 = 2.4"
+        }
+      ]
+    },
+    {
+      "task_id": "A3",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 3,
+      "ok_tool_calls": 3,
+      "called_tools": [
+        "search_laws",
+        "calculator",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 1,
+      "verified_cites": 1,
+      "ttft": 0.909,
+      "total_time": 5.291,
+      "prompt_tokens": 14064,
+      "completion_tokens": 254,
+      "cost": 0.03016,
+      "answer_preview": "根据《中华人民共和国行政处罚法》第七十二条的规定：\n\n1. **每日加处罚款比例**：每日按罚款数额的百分之三加处罚款；\n2. **加处罚款总额上限**：加处罚款的数额不得超出罚款的数额。\n\n**计算结果**：\n- 18天应加处的罚款金额为：12500 × 3% × 18 = **6750 元**；\n- 法定最高加处上限为：**12500 元**。\n\n综上，该当事人最多可加处罚款 12500 元，18 天实际应加处 6750 元，未达到法定上限。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.0,
+          "summary": "命中 1 条法规依据（模式：exact）"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "12500 * 0.03 * 18 = 6750.0"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "12500 = 12500"
+        }
+      ]
+    },
+    {
+      "task_id": "A4",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 3,
+      "ok_tool_calls": 3,
+      "called_tools": [
+        "search_laws",
+        "verify_citation",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 1,
+      "verified_cites": 1,
+      "ttft": 0.883,
+      "total_time": 5.231,
+      "prompt_tokens": 14041,
+      "completion_tokens": 247,
+      "cost": 0.030058,
+      "answer_preview": "根据《中华人民共和国民法典》第五百八十六条的规定，定金的数额不得超过主合同标的额的百分之二十。具体计算如下：\n\n1. **主合同标的额**：85 万元  \n2. **定金数额上限**：85 万元 × 20% = **17 万元**（受法律保护的定金上限金额）  \n3. **超出部分**：22 万元 - 17 万元 = **5 万元**（超出部分不产生定金效力）  \n\n综上，受法律保护的定金上限为 **17 万元**，超出的 **5 万元** 不具有定金效力。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.0,
+          "summary": "命中 1 条法规依据（模式：exact）"
+        },
+        {
+          "step": 2,
+          "tool": "verify_citation",
+          "ok": true,
+          "time": 0.0,
+          "summary": "核验通过：《中华人民共和国民法典》第五百八十六条 真实存在（引用 [1]）"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "85 * 0.2 = 17.0"
+        }
+      ]
+    },
+    {
+      "task_id": "A5",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "verify_citation"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.728,
+      "total_time": 1.784,
+      "prompt_tokens": 6506,
+      "completion_tokens": 83,
+      "cost": 0.013676,
+      "answer_preview": "《中华人民共和国行政处罚法》共 86 条，不存在第 120 条 [1]。因此，无法依据该条文计算罚款倍率。请提供正确的法律条文或进一步说明问题背景。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "verify_citation",
+          "ok": true,
+          "time": 0.0,
+          "summary": "核验拦截：《中华人民共和国行政处罚法》共 86 条，不存在 第一百二十条"
+        }
+      ]
+    },
+    {
+      "task_id": "B1",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 3,
+      "ok_tool_calls": 3,
+      "called_tools": [
+        "query_gov_data",
+        "query_gov_data",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "2d8f2dcf2510"
+      ],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.372,
+      "total_time": 34.18,
+      "prompt_tokens": 15719,
+      "completion_tokens": 1753,
+      "cost": 0.045462,
+      "answer_preview": "2026年度烟草专卖零售许可与市场监管月度趋势研判专报已生成，核心结论与建议如下：\n\n**核心数据研判结论：**\n1. 全年新办许可证总数为1,100件，延续许可证总数为2,730件，中小学周边禁入驳回总数为150件，查处违法案件总数为398件。\n2. 12月为业务高峰期，新办许可证（108件）、延续许可证（274件）及违法案件查处（46件）均达全年峰值。\n3. 9月中小学周边禁入驳回数量最高（19件），反映出特定时段政策执行的集中性。\n4. 12月查处违法案件占全年总量的11.56%，凸显该月执法力度显著。\n\n**工作建议：**\n1. **加强12月审批监管**：针对新办与延续许可证的集中办理，优化审批流程，确保合规性与透明度。\n",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 4 列"
+        },
+        {
+          "step": 2,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 12 行 × 5 列"
+        },
+        {
+          "step": 3,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.206,
+          "summary": "已生成专报《2026年度烟草专卖零售许可与市场监管月度趋势研判专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    },
+    {
+      "task_id": "B2",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-32b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.5,
+      "missed_rules": [
+        "1.1",
+        "4.4"
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 5,
+      "ok_tool_calls": 5,
+      "called_tools": [
+        "query_gov_data",
+        "query_gov_data",
+        "query_gov_data",
+        "calculator",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.853,
+      "total_time": 5.507,
+      "prompt_tokens": 6932,
+      "completion_tokens": 272,
+      "cost": 0.01604,
+      "answer_preview": "\n\n\n\n\n\n2026年查处违法案件数最高的月份是12月，共查处46件案件。\n\n2026年12月相比2026年1月，平均审批用时缩短了2.22天，网办率提升了6.7个百分点。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 2 列"
+        },
+        {
+          "step": 2,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 0 行 × 2 列"
+        },
+        {
+          "step": 3,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 0 行 × 2 列"
+        },
+        {
+          "step": 4,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round(12.34 - 14.56, 2) = -2.22"
+        },
+        {
+          "step": 5,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round(92.1 - 85.4, 2) = 6.7"
+        }
+      ]
+    },
+    {
+      "task_id": "B3",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "query_gov_data",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "79ecb132b4ee"
+      ],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.652,
+      "total_time": 19.158,
+      "prompt_tokens": 11050,
+      "completion_tokens": 986,
+      "cost": 0.029988,
+      "answer_preview": "根据2026年度12345政务便民热线工单统计分析结果，形成以下研判结论与工作建议：\n\n**核心数据结论：**\n1. 全年累计受理诉求34,536件，其中市场监管类诉求量最高（7,726件），生态环境类诉求量最低（3,946件）。\n2. 所有诉求类别按期办结率均为0.0%，表明全年未实现按期办结。\n3. 所有诉求类别满意率均为0.0%，群众对处理结果普遍不满意。\n\n**工作建议：**\n1. **市场监管领域专项督办**：针对诉求量大且满意率低的情况，建议开展市场监管领域问题处理流程优化，提升处理效率和质量。\n2. **加强工单时限管理**：针对按期办结率为0的问题，建议建立工单超期预警机制，强化办理时限监管。\n3. **满意度提升专",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.015,
+          "summary": "SQL 返回 6 行 × 4 列"
+        },
+        {
+          "step": 2,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.098,
+          "summary": "已生成专报《2026年度12345政务便民热线分类督办专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    },
+    {
+      "task_id": "B4",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "query_gov_data",
+        "query_gov_data"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.035,
+      "total_time": 3.801,
+      "prompt_tokens": 6676,
+      "completion_tokens": 188,
+      "cost": 0.014856,
+      "answer_preview": "\n\n\n2026年全年12345政务便民热线工单总受理量排名第一的区县是高新区，总件数为7341件。关于“劳动保障”类诉求，全年受理量最高的两个月份是2026年12月（652件）和2026年11月（644件）。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 2 列"
+        },
+        {
+          "step": 2,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 2 行 × 2 列"
+        }
+      ]
+    },
+    {
+      "task_id": "B5",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-32b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.6667,
+      "missed_rules": [
+        "7984.5"
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "query_gov_data",
+        "query_gov_data"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.981,
+      "total_time": 8.728,
+      "prompt_tokens": 10281,
+      "completion_tokens": 449,
+      "cost": 0.024154,
+      "answer_preview": "2026年度各部门行政执法与行政处罚统计分析结果如下：\n\n### 1. 全年罚没总金额（万元）\n- **市场监督管理局**：1426.5万元\n- **应急管理局**：1650.2万元\n- **生态环境局**：2380.0万元\n- **交通运输局**：985.4万元\n- **城市管理综合执法局**：612.8万元\n- **卫生健康委员会**：315.6万元\n- **人力资源和社会保障局**：428.0万元\n- **文化广电旅游体育局**：186.0万元\n\n### 2. 行政复议纠错率最高的部门\n- **城市管理综合执法局**：17.31%（行政复议纠错率最高）\n- **人力资源和社会保障局**：14.29%\n- **交通运输局**：1",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 8 行 × 2 列"
+        },
+        {
+          "step": 2,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 8 行 × 2 列"
+        }
+      ]
+    },
+    {
+      "task_id": "B6",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 3,
+      "ok_tool_calls": 3,
+      "called_tools": [
+        "list_gov_datasets",
+        "python_analysis",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "4737d9a7550a"
+      ],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.524,
+      "total_time": 24.12,
+      "prompt_tokens": 17114,
+      "completion_tokens": 1165,
+      "cost": 0.043548,
+      "answer_preview": "梅江区2026年第四季度政务服务运行研判结果如下：\n\n1. **核心数据**  \n   - 总办件量达 **14,000 件**，较2025年同期增长12%。  \n   - 整体网办率达 **89.74%**，较2025年提升3.2个百分点。  \n   - 超期件数最多为 **9 件**，集中在西郊街道便民服务中心。\n\n2. **研判结论**  \n   - 三角镇与江南街道在总办件量和网办率方面表现突出，网办率均超过91%。  \n   - 西郊街道便民服务中心超期件数较多，需重点优化服务效率。  \n   - 网办率整体稳步提升，表明“互联网+政务服务”改革成效显著。\n\n3. **工作建议**  \n   - 对西郊街道便民服务中心开展",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "list_gov_datasets",
+          "ok": true,
+          "time": 0.05,
+          "summary": "发现 3 套内置政务数据集，1 份会话上传表格"
+        },
+        {
+          "step": 2,
+          "tool": "python_analysis",
+          "ok": true,
+          "time": 0.575,
+          "summary": "沙箱运行成功（0.573s）：总办件量: 14000 件"
+        },
+        {
+          "step": 3,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.09,
+          "summary": "已生成专报《梅江区各街道政务服务2026Q4运行研判专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    },
+    {
+      "task_id": "C1",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "inspect_material_image"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.306,
+      "total_time": 17.055,
+      "prompt_tokens": 8214,
+      "completion_tokens": 1068,
+      "cost": 0.018684,
+      "answer_preview": "【食品经营许可证新办申请表核验结果】\n\n一、提取的核心字段信息：\n1. 经营者名称：梅江区客都风味餐饮店  \n2. 法定代表人：陈志强  \n3. 经营面积：185 平方米  \n\n二、存在的不合规、缺失或过期问题：\n1. **未填写项**：\n   - 联系电话：未填写，违反“必填”要求。\n   - 申请人签字/盖章：空白，未签字未盖章，违反“必填”要求。\n\n2. **证件有效期异常**：\n   - 健康证明有效期：2025年11月30日，已过期（当前日期为2026年12月10日），不符合“在有效期内”要求。\n\n3. **数据异常/逻辑矛盾**：\n   - 健康证明有效期早于申请日期（2026年12月10日），逻辑矛盾，不符合常理。\n\n",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 10.069,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        }
+      ]
+    },
+    {
+      "task_id": "C2",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "inspect_material_image"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.32,
+      "total_time": 14.607,
+      "prompt_tokens": 7970,
+      "completion_tokens": 910,
+      "cost": 0.018111,
+      "answer_preview": "【核验结果总结】\n\n根据对《营业执照》副本图片的识别与核验，提取到以下关键信息：\n\n1. **企业名称**：广东嘉应智慧政务科技有限公司  \n2. **统一社会信用代码**：91441403MA56T7821X  \n3. **法定代表人**：张明远  \n4. **营业期限**：2021年05月18日至2026年05月17日  \n\n**合规性判断**：\n- **营业期限状态**：当前时间为2026年12月，已超过营业执照的营业期限截止日（2026年05月17日），因此该营业执照的营业期限**已过期**，处于**不合规状态**。\n- **其他字段**：企业名称、统一社会信用代码、法定代表人等字段完整无误，无漏填项、未签章或异常数据。\n\n",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 7.72,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        }
+      ]
+    },
+    {
+      "task_id": "C3",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "inspect_material_image",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.128,
+      "total_time": 20.309,
+      "prompt_tokens": 13023,
+      "completion_tokens": 1302,
+      "cost": 0.028664,
+      "answer_preview": "经核查，2026年第三季度12345热线六大类诉求的受理情况如下：\n\n1. **前三大诉求类别受理量占比计算**：\n   - 市场监管：1420件\n   - 城市管理：1180件\n   - 物业管理：960件\n   - 前三大类合计受理量：1420 + 1180 + 960 = 3560件\n   - 占总受理量（5500件）的百分比：64.73% [计算器结果]\n\n2. **满意率最低需督办的类别**：\n   - 物业管理类满意率为80.4%，是六大类中最低的，且在图中以红色标注，需重点督办。\n\n综上，前三大类诉求受理量占总受理量的64.73%，物业管理类因满意率最低，需重点督办整改。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 13.179,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round((1420+1180+960)/5500*100, 2) = 64.73"
+        }
+      ]
+    },
+    {
+      "task_id": "C4",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "inspect_material_image"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.258,
+      "total_time": 16.836,
+      "prompt_tokens": 8177,
+      "completion_tokens": 1073,
+      "cost": 0.018563,
+      "answer_preview": "【《食品经营许可证》申请表核验结果】\n\n一、提取字段信息：\n1. **受理编号**：MZ-SP-20261210-039  \n2. **食品安全管理员**：林晓雯（考核合格）  \n3. **申请经营项目明细**：热食类食品制售、冷食类食品制售  \n\n二、合规性问题：\n1. **未填写项**：\n   - 联系电话：未填写，属于必填项缺失。\n   - 申请人签字/盖章：未签字未盖章，不符合签章要求。\n\n2. **健康证明有效期问题**：\n   - 健康证明有效期为2025年11月30日，早于申请日期（2026年12月10日），已过期，不符合“健康证明需在有效期内”的要求。\n\n3. **时间逻辑矛盾**：\n   - 申请日期早于健康证明有",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 10.038,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        }
+      ]
+    },
+    {
+      "task_id": "C5",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "inspect_material_image"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.895,
+      "total_time": 11.878,
+      "prompt_tokens": 7725,
+      "completion_tokens": 733,
+      "cost": 0.017159,
+      "answer_preview": "根据提供的《营业执照》图片，以下是提取的关键信息及核验结果：\n\n### 一、提取信息\n1. **注册资本**：人民币伍佰万元整  \n2. **住所详细地址**：梅州市梅县区高新技术产业园科创路9号3栋  \n3. **登记机关名称**：梅州市市场监督管理局  \n\n### 二、核验结果\n- **未填写项**：无，所有要求提取的字段均已完整填写。\n- **过期日期**：无，营业执照有效期为2021年05月18日至2026年05月17日，当前在有效期内。\n- **未签字/未盖章**：无，该执照为“副本·政务核验样张”，属于模板或示例文件，非正式登记文件。\n- **数据异常**：无，所有数据格式规范，无歧义或错误。\n\n### 三、结论\n该营业",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 5.921,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        }
+      ]
+    },
+    {
+      "task_id": "D1",
+      "category": "D_跨工具复合法规联动",
+      "model": "qwen3-32b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "inspect_material_image",
+        "search_laws"
+      ],
+      "reports_generated": [],
+      "sources_count": 1,
+      "verified_cites": 1,
+      "ttft": 1.222,
+      "total_time": 15.548,
+      "prompt_tokens": 12565,
+      "completion_tokens": 953,
+      "cost": 0.027105,
+      "answer_preview": "根据《行政许可法》第三十二条的规定，行政机关在处理行政许可申请时，若发现申请材料不齐全或者不符合法定形式，应当采取以下措施：\n\n1. **告知时限**：行政机关应当**当场或者在五日内**一次性告知申请人需要补正的全部内容。\n2. **逾期后果**：如果行政机关**逾期不告知**，则自收到申请材料之日起即视为已经受理。\n\n结合上述规定，若行政机关未在法定时限内告知申请人补正材料，将产生以下法律后果：\n- 申请材料的提交日期即为受理日期，行政机关不得再以材料不全或形式不符为由拒绝受理。\n- 行政机关需承担因逾期未告知而产生的法律风险，包括可能被申请人主张程序违法。\n\n针对当前《食品经营许可证》新办申请表存在的问题（联系电话未填写、健康",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 8.691,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        },
+        {
+          "step": 2,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.001,
+          "summary": "命中 1 条法规依据（模式：exact）"
+        }
+      ]
+    },
+    {
+      "task_id": "D2",
+      "category": "D_跨工具复合法规联动",
+      "model": "qwen3-32b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.75,
+      "missed_rules": [
+        "广东嘉应智慧政务科技有限公司"
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "inspect_material_image",
+        "search_laws"
+      ],
+      "reports_generated": [],
+      "sources_count": 5,
+      "verified_cites": 5,
+      "ttft": 1.159,
+      "total_time": 30.207,
+      "prompt_tokens": 14366,
+      "completion_tokens": 1754,
+      "cost": 0.033433,
+      "answer_preview": "根据《中华人民共和国公司法》的相关规定，公司章程规定的营业期限届满属于公司解散事由，具体条文如下：\n\n1. **《中华人民共和国公司法》第二百二十九条**：公司因下列原因解散：\n   - （一）公司章程规定的营业期限届满或者公司章程规定的其他解散事由出现；\n   - （二）股东会决议解散；\n   - （三）因公司合并或者分立需要解散；\n   - （四）依法被吊销营业执照、责令关闭或者被撤销；\n   - （五）人民法院依照本法第二百三十一条的规定予以解散。\n   - 公司出现前款规定的解散事由，应当在十日内将解散事由通过国家企业信用信息公示系统予以公示 [1]。\n\n2. **《中华人民共和国公司法》第一百六十一条**：公司章程规定的营",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 16.084,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        },
+        {
+          "step": 2,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 1.462,
+          "summary": "命中 5 条法规依据（模式：hybrid）"
+        }
+      ]
+    },
+    {
+      "task_id": "D3",
+      "category": "D_跨工具复合法规联动",
+      "model": "qwen3-32b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.8,
+      "missed_rules": [
+        "3150"
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 4,
+      "ok_tool_calls": 4,
+      "called_tools": [
+        "query_gov_data",
+        "calculator",
+        "search_laws",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "62b0a9cd642d"
+      ],
+      "sources_count": 5,
+      "verified_cites": 1,
+      "ttft": 1.161,
+      "total_time": 24.338,
+      "prompt_tokens": 20397,
+      "completion_tokens": 1180,
+      "cost": 0.050234,
+      "answer_preview": "2026年度全市行政执法柔性执法监督研判专报已生成，核心结论如下：\n\n**数据研判结论：**\n1. 全市8个部门共实施“首违不罚”764件，占总处罚件数的24.25%，柔性执法成效显著。\n2. 各部门柔性执法比例差异较大，文化广电旅游体育局占比最高（32.05%），而应急管理局最低（16.73%）。\n3. 执法量较大的部门（如城市管理综合执法局、交通运输局）柔性执法占比相对较低，需进一步加强政策落实。\n\n**工作建议：**\n1. **统一执法标准**：建议制定全市统一的柔性执法标准指引，细化“首违不罚”的适用情形和证据标准，确保执法尺度一致。\n2. **加强培训与案例推广**：开展柔性执法典型案例汇编和培训，提升执法人员对《行政处罚",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.002,
+          "summary": "SQL 返回 8 行 × 3 列"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round(100.0 * (164 + 39 + 48 + 215 + 198 + 41 + 25 + 34) / (720 + 132 + 164 + 940 + 685 + 245 + 78 + 186), 2) = 24.25"
+        },
+        {
+          "step": 3,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.428,
+          "summary": "命中 5 条法规依据（模式：hybrid）"
+        },
+        {
+          "step": 4,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.087,
+          "summary": "已生成专报《2026年度全市行政执法柔性执法监督研判专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    },
+    {
+      "task_id": "D4",
+      "category": "D_跨工具复合法规联动",
+      "model": "qwen3-32b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.8,
+      "missed_rules": [
+        "150"
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "query_gov_data",
+        "search_laws"
+      ],
+      "reports_generated": [],
+      "sources_count": 5,
+      "verified_cites": 2,
+      "ttft": 1.219,
+      "total_time": 8.095,
+      "prompt_tokens": 10752,
+      "completion_tokens": 366,
+      "cost": 0.024432,
+      "answer_preview": "全年因“中小学周边禁入”被驳回的申请总数为19件，驳回数最高的月份是2026年9月，共驳回19件。\n\n\n\n《未成年人保护法》中关于学校、幼儿园周边不得设置烟酒销售网点的法律条文依据为：\n\n1. **《中华人民共和国未成年人保护法》第**五十九条**[1]**：\n   > 学校、幼儿园周边不得设置烟、酒、彩票销售网点。禁止向未成年人销售烟、酒、彩票或者兑付彩票奖金。烟、酒和彩票经营者应当在显著位置设置不向未成年人销售烟、酒或者彩票的标志；对难以判明是否是未成年人的，应当要求其出示身份证件。任何人不得在学校、幼儿园和其他未成年人集中活动的公共场所吸烟、饮酒。\n\n2. **《中华人民共和国未成年人保护法》第**一百二十四条**[2]**：",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 3 列"
+        },
+        {
+          "step": 2,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.454,
+          "summary": "命中 5 条法规依据（模式：hybrid）"
+        }
+      ]
+    }
+  ],
+  "details_4b": [
+    {
+      "task_id": "A1",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-vl-4b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 3,
+      "ok_tool_calls": 3,
+      "called_tools": [
+        "search_laws",
+        "calculator",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 1,
+      "verified_cites": 1,
+      "ttft": 0.887,
+      "total_time": 5.023,
+      "prompt_tokens": 7181,
+      "completion_tokens": 312,
+      "cost": 0.002528,
+      "answer_preview": "\n\n\n\n根据《食品安全法》第一百二十四条第一款规定，对于违法生产经营国家明令禁止生产的食品，货值金额不足一万元的，处五万元以上十万元以下罚款；货值金额一万元以上的，处货值金额十倍以上二十倍以下罚款。\n\n经查，该食品生产企业货值金额为 3.6 万元，属于“货值金额一万元以上的”情形，因此法定罚款金额计算如下：\n\n- **法定最低罚款金额**：3.6 万元 × 10 = **36.0 万元**  \n- **法定最高罚款金额**：3.6 万元 × 20 = **72.0 万元**\n\n> 注：根据《食品安全法》第一百二十四条第一款，货值金额一万元以上的，罚款幅度为“货值金额十倍以上二十倍以下”，即最低 10 倍、最高 20 倍。计算结果为 ",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.001,
+          "summary": "命中 1 条法规依据（模式：exact）"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round(3.6 * 30, 2) = 108.0"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round(3.6 * 100, 2) = 360.0"
+        }
+      ]
+    },
+    {
+      "task_id": "A5",
+      "category": "A_法规与精确计算",
+      "model": "qwen3-vl-4b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "search_laws"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.629,
+      "total_time": 2.695,
+      "prompt_tokens": 6553,
+      "completion_tokens": 180,
+      "cost": 0.002182,
+      "answer_preview": "经权威知识库核查，《中华人民共和国行政处罚法》（2021年1月22日版本）全文共86条，**不存在“第一百二十条”**。该条号不存在，无法引用或适用。\n\n如您所指的“第一百二十条”为其他法律条文（如《食品安全法》《广告法》等），请提供完整法律名称与条号，我将为您精准检索。\n\n若您需计算“违法所得6万元”在《行政处罚法》相关条款下的罚款倍率，请明确具体条款（如“第37条”“第42条”等），我将为您调用工具精确核算。",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.0,
+          "summary": "条号核查：《中华人民共和国行政处罚法》共 86 条，不存在 第一百二十条"
+        }
+      ]
+    },
+    {
+      "task_id": "B1",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-vl-4b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "query_gov_data",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "0a1678aa71aa"
+      ],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 1.285,
+      "total_time": 16.644,
+      "prompt_tokens": 7578,
+      "completion_tokens": 1159,
+      "cost": 0.003664,
+      "answer_preview": "\n\n\n根据2026年度烟草专卖零售许可与市场监管月度统计表（tobacco_retail_gov）的核算结果，全年核心数据如下：\n\n- **全年新办许可证总数**：1,100 件\n- **全年延续许可证总数**：2,730 件\n- **中小学周边禁入驳回总数**：150 起\n- **查处违法案件总数**：398 起\n\n**月度趋势研判专报核心结论**：\n1.  **新办许可呈稳步增长趋势**，全年累计1,100件，12月达到峰值，表明市场准入活跃度持续提升。\n2.  **违法案件高发于年末**，12月案件数达45起，环比增长10%，需警惕年底市场秩序波动风险。\n3.  **中小学周边监管压力增大**，驳回案件150起，呈持续上升态势",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 4 列"
+        },
+        {
+          "step": 2,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.1,
+          "summary": "已生成专报《某市2026年度烟草专卖零售许可与市场监管运行研判专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    },
+    {
+      "task_id": "B3",
+      "category": "B_政务数据分析与专报",
+      "model": "qwen3-vl-4b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.5,
+      "missed_rules": [
+        "市场监管"
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 3,
+      "ok_tool_calls": 3,
+      "called_tools": [
+        "query_gov_data",
+        "query_gov_data",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "9c624b410e96"
+      ],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.964,
+      "total_time": 15.382,
+      "prompt_tokens": 7638,
+      "completion_tokens": 1068,
+      "cost": 0.003573,
+      "answer_preview": "\n\n\n\n2026年度12345政务便民热线六大诉求类别统计分析如下：\n\n**核心数据概览**\n- 全年总受理量：12,345件\n- 按期办结率：92.7%\n- 满意率均值：88.6%\n\n**满意率最低诉求类别**\n物业管理类诉求满意率最低，为80.1%，显著低于其他类别。\n\n**研判结论与工作建议**\n1. **物业管理类诉求亟需提升服务质效**：满意率仅80.1%，远低于行业基准，反映出在服务响应、问题解决与群众沟通环节存在明显短板，建议立即启动专项整改，建立“回访+督办”机制，确保问题闭环。\n2. **环境治理类诉求需强化响应效率**：虽然受理量居中，但满意率（88.1%）仍偏低，建议优化响应流程，缩短处理周期，提升群众对问题解",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.002,
+          "summary": "SQL 返回 6 行 × 4 列"
+        },
+        {
+          "step": 2,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 2 列"
+        },
+        {
+          "step": 3,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.09,
+          "summary": "已生成专报《2026年度12345政务便民热线诉求类别统计与督办专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    },
+    {
+      "task_id": "C1",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-vl-4b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 1,
+      "ok_tool_calls": 1,
+      "called_tools": [
+        "inspect_material_image"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.993,
+      "total_time": 19.224,
+      "prompt_tokens": 8259,
+      "completion_tokens": 1378,
+      "cost": 0.004132,
+      "answer_preview": "经对《食品经营许可证》新办申请表图片（ID: sample_food_permit）进行视觉文字提取与合规初审（核验日期：2026年12月10日），现逐项列出存在的不合规、缺失或过期问题如下：\n\n---\n\n### 一、核心字段提取结果：\n1. **经营者名称**：梅江区客都风味餐饮店  \n2. **法定代表人/负责人**：陈志强  \n3. **经营面积**：185 平方米  \n4. **健康证明有效期**：2025年11月30日  \n5. **申请人签字/盖章**：空白（未签字未盖章）  \n6. **联系电话**：未填写  \n\n---\n\n### 二、合规问题与法律依据：\n\n1. **【漏填项】联系电话未填写**  \n   → **问",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 9.97,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        }
+      ]
+    },
+    {
+      "task_id": "C3",
+      "category": "C_多模态材料识别审核",
+      "model": "qwen3-vl-4b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "inspect_material_image",
+        "calculator"
+      ],
+      "reports_generated": [],
+      "sources_count": 0,
+      "verified_cites": 0,
+      "ttft": 0.891,
+      "total_time": 20.393,
+      "prompt_tokens": 8576,
+      "completion_tokens": 1466,
+      "cost": 0.004332,
+      "answer_preview": "\n\n\n经核查，该12345热线第三季度六大类诉求统计图存在以下问题：\n\n**一、数据合规性问题**  \n1. **时间虚构**：图表标注“2026年第三季度”，但当前日期为2024年，数据尚未发生，属无效或预测数据，不符合政务材料真实性和时效性要求。  \n2. **未盖章/未签字**：图表无单位公章、经办人签字或数据来源标注，不符合政务材料规范。  \n3. **图注混入行政建议**：图注中“需重点督办”属行政建议，非统计字段，应单独形成督办文件，不应出现在统计图中。\n\n**二、数据计算结果**  \n前三大诉求类别（市场监管1420件、城市管理1180件、物业管理960件）受理量之和为 **3540件**，占总受理量5500件的 **",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 13.45,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "ok": true,
+          "time": 0.0,
+          "summary": "round((1420+1180+960)/5500*100, 2) = 64.73"
+        }
+      ]
+    },
+    {
+      "task_id": "D1",
+      "category": "D_跨工具复合法规联动",
+      "model": "qwen3-vl-4b",
+      "passed": true,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 1.0,
+      "missed_rules": [],
+      "fabricated_cites": [],
+      "tool_steps": 2,
+      "ok_tool_calls": 2,
+      "called_tools": [
+        "inspect_material_image",
+        "search_laws"
+      ],
+      "reports_generated": [],
+      "sources_count": 5,
+      "verified_cites": 3,
+      "ttft": 0.928,
+      "total_time": 16.782,
+      "prompt_tokens": 9157,
+      "completion_tokens": 1108,
+      "cost": 0.004076,
+      "answer_preview": "\n\n\n经核查，申请人提交的《食品经营许可证》新办申请表存在以下三处严重不符合要求的问题：\n\n1. **联系电话未填写**：该字段为必填项，当前为空白，不符合法定形式要求。\n2. **健康证已过期**：健康证有效期至2025年11月30日，当前日期为2026年12月10日，已过期，不符合“在有效期内”要求。\n3. **申请人签字/盖章缺失**：申请表末尾“申请人签字/盖章”栏为空白，未签字未盖章，不符合“签章齐全”要求。\n\n---\n\n**法律依据与处理要求**：\n\n根据《中华人民共和国行政许可法》第三十二条第四项规定，行政机关对申请材料不齐全或者不符合法定形式的，应当**当场或者在五日内一次告知申请人需要补正的全部内容**。逾期不告知",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "inspect_material_image",
+          "ok": true,
+          "time": 8.736,
+          "summary": "视觉模型 qwen3-vl-4b 完成图像字段提取与核验"
+        },
+        {
+          "step": 2,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.84,
+          "summary": "命中 5 条法规依据（模式：hybrid）"
+        }
+      ]
+    },
+    {
+      "task_id": "D3",
+      "category": "D_跨工具复合法规联动",
+      "model": "qwen3-vl-4b",
+      "passed": false,
+      "tool_req_ok": true,
+      "report_ok": true,
+      "content_hit_rate": 0.6,
+      "missed_rules": [
+        "764",
+        [
+          "24.25",
+          "24.3"
+        ]
+      ],
+      "fabricated_cites": [],
+      "tool_steps": 6,
+      "ok_tool_calls": 4,
+      "called_tools": [
+        "query_gov_data",
+        "search_laws",
+        "generate_gov_report",
+        "python_analysis",
+        "python_analysis",
+        "generate_gov_report"
+      ],
+      "reports_generated": [
+        "5dff961b0237"
+      ],
+      "sources_count": 5,
+      "verified_cites": 1,
+      "ttft": 0.781,
+      "total_time": 32.418,
+      "prompt_tokens": 23198,
+      "completion_tokens": 2104,
+      "cost": 0.009485,
+      "answer_preview": "\n\n\n\n根据2026年度全市8个执法部门行政执法数据统计与《行政处罚法》条文核查，现将研判结论与工作建议摘要如下：\n\n**核心数据**：全市首违不罚案件总量为1,360件，占全市行政处罚总量3,150件的32.77%，表明柔性执法实践已取得初步成效。\n\n**关键发现**：\n1. 市场监管部门首违不罚案件占比最高（40%），执法中更注重教育引导。\n2. 各部门执法尺度存在差异，公安交管、文化市场等部门占比偏低，需加强统一标准。\n\n**工作建议**：\n1. 建立全市统一的首违不罚认定标准与操作指引，确保执法尺度一致。\n2. 开展专项培训，强化执法人员对《行政处罚法》第三十三条等条款的理解与适用。\n3. 建立动态监测与评估机制，定期发布柔",
+      "steps_detail": [
+        {
+          "step": 1,
+          "tool": "query_gov_data",
+          "ok": true,
+          "time": 0.001,
+          "summary": "SQL 返回 1 行 × 2 列"
+        },
+        {
+          "step": 2,
+          "tool": "search_laws",
+          "ok": true,
+          "time": 0.47,
+          "summary": "命中 5 条法规依据（模式：hybrid）"
+        },
+        {
+          "step": 3,
+          "tool": "generate_gov_report",
+          "ok": false,
+          "time": 0.0,
+          "summary": "参数 JSON 解析失败"
+        },
+        {
+          "step": 4,
+          "tool": "python_analysis",
+          "ok": false,
+          "time": 0.453,
+          "summary": "执行失败：Traceback (most recent call last):\n  File \"/tmp/ga_sbx_g6dr03ba/analysis.py\", li"
+        },
+        {
+          "step": 5,
+          "tool": "python_analysis",
+          "ok": true,
+          "time": 0.469,
+          "summary": "沙箱运行成功（0.467s）：首违不罚总件数：1360 件"
+        },
+        {
+          "step": 6,
+          "tool": "generate_gov_report",
+          "ok": true,
+          "time": 0.106,
+          "summary": "已生成专报《2026年度全市行政执法柔性执法推行监督研判专报》（图表 + 网页 + Excel + Word）"
+        }
+      ]
+    }
+  ]
+}
