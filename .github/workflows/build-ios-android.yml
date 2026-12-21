@@ -29,7 +29,9 @@ jobs:
           npx cap sync android
       - name: Assemble Android APK
         working-directory: frontend/android
-        run: ./gradlew assembleDebug
+        run: |
+          chmod +x ./gradlew
+          ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: GovAgent-Android-APK
@@ -48,6 +50,7 @@ jobs:
         run: |
           npm install
           npm run build
+          rm -rf ios/App/CapApp-SPM/symlinks
           npx cap sync ios
       - name: Build Xcode App Bundle (Unsigned for Sideloadly / AltStore or Ad-Hoc Signing)
         working-directory: frontend/ios/App
